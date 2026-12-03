@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Video Gallery</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0c0e16;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px;
+  background: #151927;
+  border-bottom: 1px solid #292e40;
+}
+
+header h2 {
+  color: #858bff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 22px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  background: #181d2b;
+  padding: 10px;
+  border-radius: 13px;
+  overflow: hidden;
+  transition: .25s;
+}
+
+.video-card:hover {
+  transform: translateY(-4px);
+  background: #22283a;
+}
+
+.video-card iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 9px;
+  display: block;
+}
+
+.video-card h3 {
+  font-size: 15px;
+  margin: 12px 3px 5px;
+}
+
+.video-card p {
+  color: #9299ac;
+  font-size: 12px;
+  margin: 3px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>▶ My Video Gallery</h2>
+</header>
+
+<div class="container">
+
+  <div class="video-grid">
+
+    <!-- VIDEO 1 -->
+    <div class="video-card">
+      <iframe
+        src="https://www.youtube.com/embed/VIDEO_ID"
+        allowfullscreen>
+      </iframe>
+      <h3>Video Pertama</h3>
+      <p>Video koleksi saya</p>
+    </div>
+
+    <!-- VIDEO 2 -->
+    <div class="video-card">
+      <iframe
+        src="https://www.youtube.com/embed/VIDEO_ID"
+        allowfullscreen>
+      </iframe>
+      <h3>Video Kedua</h3>
+      <p>Video koleksi saya</p>
+    </div>
+
+    <!-- VIDEO 3 -->
+    <div class="video-card">
+      <iframe
+        src="https://www.youtube.com/embed/VIDEO_ID"
+        allowfullscreen>
+      </iframe>
+      <h3>Video Ketiga</h3>
+      <p>Video koleksi saya</p>
+    </div>
+
+    <!-- TAMBAHKAN VIDEO BARU DI SINI -->
+
+  </div>
+
+</div>
+
+</body>
+</html>
